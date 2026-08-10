@@ -1,0 +1,60 @@
+# ==============================================================================
+# STANDARD .GITIGNORE FOR NODE.JS & REACT MONOREPO
+# ==============================================================================
+
+# 1. DEPENDENCIES (Folder modul pihak ketiga, wajib diabaikan karena ukurannya sangat besar)
+node_modules/
+jspm_packages/
+web_modules/
+my-backend/node_modules/
+
+# 2. SECURITY & ENVIRONMENT VARIABLES (Sangat Rahasia - Anti Kebocoran Data!)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+my-backend/.env
+
+# 3. BUILD OUTPUTS (Folder hasil kompilasi React/Vite, tidak perlu masuk Git)
+dist/
+dist-ssr/
+build/
+out/
+.next/
+.nuxt/
+
+# 4. LOGS & DIAGNOSTICS (File catatan error otomatis dari sistem)
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# 5. OPERATING SYSTEM FILES (File sampah otomatis bawaan Windows dan macOS)
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# 6. IDEs & EDITORS CONFIGURATIONS (Konfigurasi workspace pribadi developer)
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.eslintcache
+
+# 7. TESTING & COVERAGE (File laporan hasil testing kode)
+coverage/
+.nyc_output/
+
+# 8. POSTGRESQL / LOCAL DATABASE DUMPS (File backup database lokal, jangan ke Git)
+*.sql
+*.dump
